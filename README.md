@@ -1,22 +1,16 @@
 # Python-Finance-Course-Practice
 
-
-
-
-大一金科Python的金融应用课上的一些练习和作业。📈
+Some exercises and assignments from the Python for Finance course in my freshman year of Financial Technology.📈
 
 ## 📦 
-这里存放了：
-- 🏫 **第一学期 & 第二学期** 的全部上课练习
-- 📝 **平时作业** 代码与报告
-- 🎓 **期末作业** 以及配套的 **数据文件** (Data文件夹)
+Here is the English translation of the text in the image:
+This repository contains:
 
-## 🏆 战报
-课程也结束了：
-- 第一学期该科绩点：**3.9**
-- 第二学期该科绩点：**4.5**
+📥 All in-class exercises from Semester 1 & Semester 2
 
-不算高，非常感谢老师手下留情！🙏
+📝 Regular Assignments (code and reports)
 
-## 💡 使用说明
-- 代码为课程练习存档，部分依赖特定数据路径，请结合 `Data` 文件夹食用。
+🎓 Final Assignment along with the matching finance data files (Data folder)
+
+💡 Usage Instructions
+The code serves as an archive of course exercises. Some parts depend on specific data paths; please use them in conjunction with the Data folder.
